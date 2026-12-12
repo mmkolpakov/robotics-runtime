@@ -108,7 +108,7 @@ jobs:
           cache-dependency-glob: uv.lock
       - run: uv sync --locked --all-packages --all-groups
       - name: Verify hosted runner dependency updates
-        uses: docker://renovate/renovate:43.257.5@sha256:3c9169d402da098f57eaf16d03947777a195bb91383d9000ad02dee92e0a0a7d
+        uses: docker://renovate/renovate:45.30.3@sha256:5dacf9cbea381b9861468c9f23198b7067ceef6d15e74c1667f7120b7ec5751f
         with:
           entrypoint: node
           args: test/renovate/check-runners.mjs /usr/local/renovate
